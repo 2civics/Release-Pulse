@@ -9,6 +9,10 @@ Track GitHub Releases and PowerShell Gallery download counts in one clean Window
 
 ---
 
+<img width="1226" height="833" alt="Screenshot 2026-11-28 061040" src="https://github.com/user-attachments/assets/330b81ec-16cd-4ccb-97fb-4ccb24e48826" />
+
+---
+
 ## Key Features
 
 * **Unified Telemetry Dashboard:** Aggregates release asset downloads across your GitHub repositories and cumulative package downloads from the PowerShell Gallery with real-time search, source filtering (`All Sources`, `GitHub`, `PSGallery`), and KPI summary cards.
