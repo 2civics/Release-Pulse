@@ -3,7 +3,7 @@
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE?logo=powershell&logoColor=white)](https://github.com/2civics/Release-Pulse)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/2civics/Release-Pulse)
 [![PowerShell Gallery](https://img.shields.io/powershellgallery/v/ReleasePulse?label=PSGallery&color=22C55E)](https://www.powershellgallery.com/packages/ReleasePulse/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Track GitHub Releases and PowerShell Gallery download counts in one clean Windows 10/11 WPF dashboard. **ReleasePulse** pulls live asset and package stats, logs CSV history to chart download growth over time, and supports Auto, Dark, and Light Fluent themes. Runs natively on Windows PowerShell 5.1 and PowerShell 7.x with zero external dependencies.
 
